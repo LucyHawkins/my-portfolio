@@ -3,7 +3,7 @@ A responsive personal portfolio website showcasing my web development skills
 
 ## About This Project
 
-This portfolio website is just a tets
+This portfolio website is just a test
 
 ## Technologies Use
 
